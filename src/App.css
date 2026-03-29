@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #edefee;
+  color: #333333;
+}
+
+a {
+  text-decoration: none;
+}
+
+.home-container,
+.booking-container,
+.confirmed-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.hero {
+  background-color: #495e57;
+  color: white;
+  padding: 80px 20px;
+  border-radius: 16px;
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.primary-btn {
+  background-color: #f4ce14;
+  color: #333333;
+  border: none;
+  padding: 14px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary-btn:hover {
+  background-color: #e6c200;
+}
+
+.booking-container h2,
+.confirmed-container h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.booking-card,
+.confirmed-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-form label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+  margin: 0;
+}
+
+.confirmed-card p {
+  font-size: 18px;
+  text-align: center;
+}
+
+.back-home {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .booking-card,
+  .confirmed-card {
+    padding: 20px;
+  }
+}
